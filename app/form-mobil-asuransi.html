@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembelian Asuransi - AsuransiKu</title>
+  <link rel="stylesheet" href="../css/product.css">
+</head>
+<body class="need-login">
+  <header class="navbar">
+    <div class="logo">AsuransiKu</div>
+    <ul>
+      <li><a href="index.html" class="btn">Home</a></li>
+      <li><a id="logout-btn" class="btn btn-danger">Logout</a></li>
+    </ul>
+  </header>
+
+  <main class="container">
+    <h2>Pembelian Produk Asuransi Mobil</h2>
+    <p>Isi data berikut untuk membeli asuransi mobil Anda:</p>
+
+    <form id="insuranceForm" class="form-container">
+      <div class="form-group">
+        <label for="merk">Merk Mobil</label>
+        <input type="text" id="merk" required>
+      </div>
+
+      <div class="form-group">
+        <label for="jenis">Jenis Mobil</label>
+        <input type="text" id="jenis" required>
+      </div>
+
+      <div class="form-group">
+        <label for="tahun">Tahun Pembuatan</label>
+        <input type="number" id="tahun" min="1900" max="2025" required>
+      </div>
+
+      <div class="form-group">
+        <label for="harga">Harga Mobil (Rp)</label>
+        <input type="number" id="harga" required>
+      </div>
+
+      <div class="form-group">
+        <label for="plat">Nomor Plat Mobil</label>
+        <input type="text" id="plat" required>
+      </div>
+
+      <div class="form-group">
+        <label for="mesin">Nomor Mesin</label>
+        <input type="text" id="mesin" required>
+      </div>
+
+      <div class="form-group">
+        <label for="rangka">Nomor Rangka</label>
+        <input type="text" id="rangka" required>
+      </div>
+
+      <div class="form-group">
+        <label for="pemilik">Nama Pemilik</label>
+        <input type="text" id="pemilik" required>
+      </div>
+
+      <div class="form-group">
+        <label>Foto Mobil (Depan, Belakang, Kiri, Kanan, Dashboard, Mesin)</label>
+        <input type="file" id="fotoMobil" multiple accept="image/*" required>
+        <div id="previewFoto" style="display:flex; flex-wrap:wrap; gap:10px; margin-top:10px;"></div>
+      </div>
+
+      <button type="button" class="btn btn-primary full-width" onclick="hitungPremiMobil()">Hitung Premi</button>
+      <br><br>
+      <a href="checkout.html" class="btn btn-checkout">Checkout</a>
+    </form>
+
+    <div id="hasilPremi" class="form-container" style="display:none; margin-top:20px;">
+      <h3>Hasil Perhitungan Premi</h3>
+      <p id="premiText"></p>
+    </div>
+  </main>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

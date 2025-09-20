@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout Pembayaran - AsuransiKu</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="need-login">
+  <header class="navbar">
+    <div class="logo">AsuransiKu</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a id="logout-btn" class="btn btn-danger">Logout</a></li>
+    </ul>
+  </header>
+
+  <main class="container">
+    <h2>Checkout Pembayaran</h2>
+    <p>Silakan selesaikan pembayaran premi Anda.</p>
+
+    <div class="checkout-summary form-container">
+      <h3>Ringkasan Pembelian</h3>
+      <div id="checkoutDetail"></div>
+      <p><strong>Total Premi:</strong> Rp <span id="checkoutPremi"></span></p>
+    </div>
+
+    <div class="form-container">
+      <div class="form-group">
+        <label for="metode">Pilih Metode Pembayaran</label>
+        <select id="metode" required>
+          <option value="">-- Pilih --</option>
+          <option value="transfer">Transfer Bank</option>
+          <option value="ewallet">E-Wallet (Dana/OVO/GoPay)</option>
+          <option value="credit">Kartu Kredit/Debit</option>
+        </select>
+      </div>
+
+      <button class="btn btn-primary full-width" onclick="bayar()">Bayar Sekarang</button>
+    </div>
+  </main>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

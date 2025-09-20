@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembelian Asuransi Jiwa - AsuransiKu</title>
+  <link rel="stylesheet" href="../css/product.css">
+</head>
+<body class="need-login">
+  <header class="navbar">
+    <div class="logo">AsuransiKu</div>
+    <ul>
+      <li><a href="index.html" class="btn">Home</a></li>
+      <li><a id="logout-btn" class="btn btn-danger">Logout</a></li>
+    </ul>
+  </header>
+
+  <main class="container">
+    <h2>Pembelian Produk Asuransi Jiwa</h2>
+    <p>Isi data berikut untuk membeli asuransi jiwa:</p>
+
+    <form id="jiwaForm" class="form-container">
+      <div class="form-group">
+        <label for="nama">Nama Lengkap (sesuai KTP)</label>
+        <input type="text" id="nama" required>
+      </div>
+
+      <div class="form-group">
+        <label for="tglLahir">Tanggal Lahir</label>
+        <input type="date" id="tglLahir" required>
+      </div>
+
+      <div class="form-group">
+        <label for="pertanggungan">Besaran Pertanggungan</label>
+        <select id="pertanggungan" required>
+          <option value="">Pilih Nilai Pertanggungan</option>
+          <option value="1000000000">Rp1.000.000.000</option>
+          <option value="2000000000">Rp2.000.000.000</option>
+          <option value="3500000000">Rp3.500.000.000</option>
+          <option value="5000000000">Rp5.000.000.000</option>
+          <option value="10000000000">Rp10.000.000.000</option>
+        </select>
+      </div>
+
+      <button type="button" class="btn btn-primary full-width" onclick="hitungPremiJiwa()">Hitung Premi</button>
+      <br><br>
+      <a href="checkout.html" class="btn btn-checkout">Checkout</a>
+    </form>
+
+    <div id="hasilPremi" class="form-container" style="display:none; margin-top:20px;">
+      <h3>Hasil Perhitungan Premi</h3>
+      <p id="premiText"></p>
+    </div>
+  </main>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
